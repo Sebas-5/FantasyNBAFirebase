@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">Fantasy NBA</string>
+    <string name="titulo_lista">Bienvenido a tu fantasy league</string>
+    <string name="buscar_equipo">Busca jugadores por equipo</string>
+    <string name="boton_add">Añadir</string>
+    <string name="boton_delete">Borrar</string>
+    <string name="dialogo_titulo">Borrar jugadores</string>
+    <string name="dialogo_texto">¿Seguro que quieres borrar los jugadores marcados? No se puede deshacer.</string>
+    <string name="ok">OK</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="nuevo_jugador">Nuevo partido</string>
+    <string name="elige_nombre">Nombre del jugador</string>
+    <string name="elige_equipo">Equipo en el que juega</string>
+    <string name="elige_rival">Equipo contra el que jugó</string>
+    <string name="elige_posiciones">Selecciona una o más posiciones:</string>
+    <string name="puntos_partido">Puntos que metió en el partido:</string>
+    <string name="fecha_partido">Fecha del partido:</string>
+    <string name="elegir_fecha">Elegir fecha</string>
+    <string name="sin_fecha">Sin fecha</string>
+    <string name="jugador_guardado">Jugador añadido</string>
+    <string name="faltan_datos">Faltan datos, no se ha guardado el jugador</string>
+    <string name="partidos_jugados">Partidos jugados: %1$d</string>
+    <string name="media_puntos">Media de puntos: %1$s</string>
+    <string name="puntos_este_partido">En el partido contra %1$s (%2$s) metió %3$d puntos</string>
+
+    <string name="editar_jugador">Editar partido</string>
+    <string name="url_imagen">URL de una foto (opcional)</string>
+    <string name="lista_vacia">Todavía no hay jugadores, añade uno con el botón de abajo</string>
+    <string name="creado_por">Creado por: %1$s</string>
+    <string name="creador_desconocido">datos de ejemplo</string>
+    <string name="no_puedes_editar">Solo puede modificarlo el usuario que lo creó</string>
+    <string name="cerrar_sesion">Cerrar sesión</string>
+    <string name="sms_titulo">Enviar el mejor jugador por SMS</string>
+    <string name="sms_telefono">Número de teléfono</string>
+    <string name="sms_enviar">Enviar</string>
+    <string name="sms_enviado">SMS enviado</string>
+    <string name="sms_sin_numero">Escribe un número de teléfono</string>
+    <string name="sms_sin_permiso">Sin permiso no se puede enviar el SMS</string>
+    <string name="login_subtitulo">Inicia sesión o regístrate para ver tu liga</string>
+    <string name="email">Email</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="iniciar_sesion">Iniciar sesión</string>
+    <string name="registrarse">Registrarse</string>
+    <string name="olvide_contrasena">He olvidado mi contraseña</string>
+
+    <string name="desc_lebron">LeBron Raymone James Sr. (Akron, Ohio, 30 de diciembre de 1984) es un jugador de baloncesto estadounidense que pertenece a la plantilla de los Philadelphia 76ers de la NBA. Con 2,06 metros de estatura, su posición es la de alero, pero su talento, versatilidad y poderío físico le permiten jugar tanto de base como de ala-pívot. James es el máximo anotador de la historia de la NBA, el que más encuentros ha disputado y es considerado como uno de los mejores jugadores de baloncesto del mundo y de la historia.\n\nJames se proclamó tres veces Mr. Basketball en Ohio durante el instituto. Apenas estaba cursando su temporada sophomore en St. Vincent-St. Mary High School, ya era considerado por los medios de comunicación como una futura gran estrella de la NBA. Firmó un contrato de 90 millones de dólares con Nike antes de debutar en la NBA. Con 18 años fue elegido en la primera posición del Draft de la NBA de 2003 por Cleveland Cavaliers. Con los Cavs ratificó el prometedor futuro que se labró durante su estancia en el instituto y en su primera temporada se llevó el premio al rookie del año.\n\nDesde 2005 ha sido All-Star (siendo tres veces MVP) y ha formado parte de los mejores quintetos de la liga, elegido en trece ocasiones en el primero. Su primer premio individual importante llegó el 4 de mayo de 2009 al ser nombrado MVP de la temporada 2008-09, galardón que ganaría también en las temporadas 2009-10, 2011-12 y 2012-13. Luego, en 2012, 2013, 2016 y 2020 fue campeón de la NBA y MVP de las Finales.\n\nEl 7 de febrero de 2023, se colocó como máximo anotador de la historia de la liga al superar los 38 387 puntos de Kareem Abdul-Jabbar. Con la selección de Estados Unidos ha conseguido tres oros olímpicos en Pekín 2008, Londres 2012 y París 2024.</string>
+    <string name="desc_luka">Luka Dončić (Liubliana, 28 de febrero de 1999) es un jugador de baloncesto esloveno que pertenece a la plantilla de Los Angeles Lakers de la NBA. Con 2,03 metros de altura juega en la posición de base pero también puede jugar como escolta.\n\nConsiderado como uno de los jugadores europeos más prometedores de todos los tiempos, Dončić debutó como profesional en abril de 2015 con el Real Madrid a los 16 años de edad. En la temporada 2017-18 lideró al equipo madrileño a ganar el doblete ACB-Euroliga y fue nombrado MVP de ambas competiciones.\n\nFue elegido en la tercera posición del Draft de la NBA de 2018 por los Atlanta Hawks, quienes traspasaron sus derechos inmediatamente a los Dallas Mavericks. En su primera temporada fue nombrado Rookie del Año. En febrero de 2025 fue traspasado a los Lakers en uno de los movimientos más inesperados de la historia de la NBA.\n\nEs internacional con la selección de Eslovenia desde 2017. Ese año ganó el EuroBasket y fue incluido en el mejor quinteto del torneo.</string>
+    <string name="desc_curry">Wardell Stephen Curry II (Akron, Ohio, 14 de marzo de 1988) es un jugador de baloncesto estadounidense que pertenece a la plantilla de los Golden State Warriors de la NBA. Con 1,88 metros de altura, juega en la posición de base.\n\nHijo del exjugador de la NBA Dell Curry y hermano mayor del también jugador Seth Curry, jugó a nivel universitario tres años en Davidson y fue elegido por los Warriors en la séptima posición del Draft de la NBA de 2009. A lo largo de su carrera ha sido cuatro veces campeón de la NBA, dos veces MVP de la temporada regular y una vez MVP de las Finales, además de conseguir dos Copas del Mundo y un oro olímpico con la selección estadounidense. Es considerado como el mejor tirador de la historia del baloncesto y es el líder histórico de la NBA en triples anotados.</string>
+    <string name="desc_jokic">Nikola Jokić (Sombor, Serbia, 19 de febrero de 1995) es un jugador de baloncesto serbio que pertenece a la plantilla de los Denver Nuggets de la NBA. Con 2,11 metros de estatura se desempeña en la posición de pívot.\n\nConsiderado como uno de los mejores jugadores del mundo, desde que llegó a la NBA ha sido ocho veces All-Star, tres veces MVP de la temporada y una vez MVP de las Finales.</string>
+    <string name="desc_wembanyama">Victor Wembanyama (Le Chesnay, Yvelines, 4 de enero de 2004) es un jugador de baloncesto francés que pertenece a la plantilla de los San Antonio Spurs de la NBA. Con 2,24 metros de estatura, juega en la posición de pívot. Está considerado uno de los mejores jugadores europeos de su generación.</string>
+    <string name="desc_giannis">Giannis Ougko Antetokounmpo (Atenas, 6 de diciembre de 1994) es un jugador de baloncesto greco-nigeriano que pertenece a la plantilla de los Miami Heat de la NBA. Con 2,11 metros de altura, juega en la posición de ala-pívot, pero debido a su gran versatilidad es capaz de jugar tanto de alero como de pívot.\n\nSus hermanos Thanasis (n. 1992), Kostas (n. 1997) y Alex (n. 2001) también son jugadores profesionales de baloncesto.\n\nDesde que llegó a la NBA ha sido nueve veces All-Star, una vez MVP de la NBA Cup, dos veces MVP de la temporada y una vez MVP de las Finales.</string>
+    <string name="desc_aldama">Santiago Aldama Toledo (Las Palmas de Gran Canaria, Canarias, 10 de enero de 2001) es un jugador de baloncesto español que pertenece a la plantilla de los Dallas Mavericks de la NBA. Con 2,13 metros de estatura, juega en la posición de ala-pívot.\n\nEs hijo del también jugador de baloncesto Santiago Aldama Alesón.</string>
+</resources>

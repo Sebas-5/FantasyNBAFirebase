@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "488883330120",
+    "project_id": "fantasy-nba-sebas",
+    "storage_bucket": "fantasy-nba-sebas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488883330120:android:d568b56a023e8b7253cc7d",
+        "android_client_info": {
+          "package_name": "com.example.fantasynba"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfjZtL4K5FDgyb2bnqfXcEut_HpIfCHgw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
